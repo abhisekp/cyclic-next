@@ -54,8 +54,8 @@
     "prepack": "npm run build"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
+    "@biomejs/biome": "2.6.11",
     "rollup": "4.64.5",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
